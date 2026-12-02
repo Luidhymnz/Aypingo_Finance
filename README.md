@@ -1,46 +1,71 @@
+
+<img width="1672" height="941" alt="Banner Aypingo Finance com Cães" src="https://github.com/user-attachments/assets/f24a51c6-916c-4cea-afbc-7f07bd8b5765" />
+
+<div align="center">
+
 # 🐶 AYPINGO FINANCE
 
-### Seu dinheiro organizado. Suas decisões mais inteligentes.
+**Seu dinheiro organizado. Suas decisões mais inteligentes.**
 
-Um projeto de gestão financeira pessoal desenvolvido com **Python**, banco de dados e integração futura com **Inteligência Artificial**.
+![Status](https://img.shields.io/badge/Status-Em%20Desenvolvimento-yellow?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-3.10+-blue?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/Database-SQL-lightgrey?style=for-the-badge&logo=postgresql&logoColor=white)
+![Figma](https://img.shields.io/badge/Design-Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
-O AYPINGO FINANCE tem como objetivo ajudar pessoas a organizarem sua vida financeira, acompanharem receitas e despesas e obterem uma visão mais clara sobre seus hábitos de consumo.
+</div>
 
-## 🎯 Objetivo do projeto
+---
 
-Desenvolver uma aplicação de controle financeiro pessoal que permita registrar movimentações, acompanhar o orçamento e gerar informações úteis para auxiliar na tomada de decisões financeiras.
+## 📌 Sobre o Projeto
 
-## ⚙️ Tecnologias
+O **AYPINGO FINANCE** é uma solução de gestão financeira pessoal projetada para transformar dados brutos de movimentações bancárias em inteligência de consumo. 
 
-As tecnologias previstas para o desenvolvimento incluem:
+Mais do que uma simples planilha de gastos, a plataforma une a robustez do **Python** e bancos de dados relacionais (**SQL**) com o poder da **Inteligência Artificial** para identificar padrões, prever cenários e auxiliar na tomada de decisões financeiras estratégicas.
 
-- **Python** — lógica e desenvolvimento da aplicação.
-- **SQL** — consultas e manipulação de dados.
-- **Banco de dados** — armazenamento e gerenciamento das informações.
-- **Inteligência Artificial** — integração futura para análises e recomendações financeiras.
-- **Figma** - Criação dos avatares e layout do app.
+---
 
-## 🚀 Funcionalidades planejadas
+## ✨ Funcionalidades e Roadmap
 
-- [ ] Cadastro de receitas.
-- [ ] Cadastro de despesas.
-- [ ] Categorização de movimentações financeiras.
-- [ ] Consulta de saldo e movimentações.
-- [ ] Relatórios financeiros.
-- [ ] Visualização de gastos por categoria.
-- [ ] Análise de hábitos financeiros.
-- [ ] Integração com inteligência artificial.
-- [ ] Assistente financeiro virtual.
+O desenvolvimento está dividido em etapas evolutivas, partindo do núcleo transacional até a camada de inteligência artificial:
 
-## 📂 Estrutura do projeto
+### Fase 1: Núcleo Financeiro (Core)
+- [ ] **Gestão de Fluxo de Caixa:** Registro completo (CRUD) de receitas e despesas.
+- [ ] **Categorização Inteligente:** Organização estruturada por centros de custo e tipos de gasto.
+- [ ] **Controle de Saldo:** Consulta em tempo real de balanço mensal e histórico detalhado.
 
-A estrutura será organizada conforme o desenvolvimento da aplicação.
+### Fase 2: Análise e Visualização
+- [ ] **Relatórios Gerenciais:** Consolidação de dados por período.
+- [ ] **Mapeamento de Consumo:** Distribuição percentual de gastos por categoria.
+- [ ] **Diagnóstico de Hábitos:** Identificação de gargalos financeiros e oportunidades de economia.
+
+### Fase 3: Inteligência Artificial
+- [ ] **Análise Preditiva:** Projeções de orçamento baseadas no histórico do usuário.
+- [ ] **Assistente Financeiro Virtual:** Recomendações personalizadas e alertas proativos via IA.
+
+---
+
+## 🛠️ Stack Tecnológica
+
+* **Backend & Lógica de Negócio:** Python
+* **Persistência & Modelagem de Dados:** SQL / Banco de Dados Relacional
+* **Inteligência Artificial:** Modelos de análise de dados e processamento de linguagem natural (em planejamento)
+* **UI/UX & Identidade Visual:** Figma (prototipação de interfaces e design de avatares)
+
+---
+
+## 📂 Arquitetura do Projeto
+
+O repositório segue uma estrutura modular voltada para escalabilidade, facilidade de manutenção e boas práticas de engenharia de software:
 
 ```text
-Ainda será estruturada de forma onde apresenta organização e ordem para ser seguida. Trazendo conforto e acessibilidade para quem visualizar.
- 
-```
-
-## 📈 Desenvolvimento
-
-Este projeto está em desenvolvimento e também possui finalidade educacional, servindo como aplicação prática dos conhecimentos adquiridos em programação
+aypingo-finance/
+├── assets/          # Identidade visual, avatares e protótipos (Figma)
+├── database/        # Scripts SQL, migrations e modelagem do banco
+├── src/
+│   ├── controllers/ # Regras de negócio e fluxo da aplicação
+│   ├── models/      # Entidades e comunicação com o banco de dados
+│   ├── services/    # Integrações externas e módulos de IA
+│   └── utils/       # Funções auxiliares, validadores e formatadores
+├── tests/           # Testes unitários e de integração
+├── .gitignore       # Arquivos ignorados pelo controle de versão
+└── README.md        # Documentação principal do projeto
